@@ -30,7 +30,7 @@
     },
     "2026-12-02": {
       "tier1": 0,
-      "tier2": 0
+      "tier2": 2
     }
   },
   "seen": {
@@ -121,7 +121,11 @@
     "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955027.html": "2026-12-02",
     "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955014.html": "2026-12-02",
     "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-843101255.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-302955290.html": "2026-12-02"
+    "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-302955290.html": "2026-12-02",
+    "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-886745163.html": "2026-12-02",
+    "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html": "2026-12-02",
+    "https://www.prnewswire.com/news-releases/enbridge-inc-announces-3-quarterly-dividend-increase-for-2027-894536785.html": "2026-12-02",
+    "https://www.prnewswire.com/news-releases/enbridge-inc-announces-3-quarterly-dividend-increase-for-2027-302954535.html": "2026-12-02"
   },
   "tier1_last": {
     "O": "2026-11-30",
