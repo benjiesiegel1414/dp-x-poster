@@ -29,7 +29,7 @@
       "tier2": 0
     },
     "2026-12-02": {
-      "tier1": 0,
+      "tier1": 1,
       "tier2": 2
     }
   },
@@ -139,7 +139,8 @@
     "https://www.globenewswire.com/news-release/2026/12/02/3414330/9057/en/pennantpark-investment-corporation-announces-monthly-distribution-of-0-08-per-share.html": "2026-12-02",
     "https://www.globenewswire.com/news-release/2026/12/02/3414332/0/en/pennantpark-floating-rate-capital-ltd-announces-monthly-distribution-of-0-0817-per-share.html": "2026-12-02",
     "https://www.globenewswire.com/news-release/2026/12/02/3414280/0/en/friedman-industries-incorporated-announces-cash-dividend.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414267/0/en/correction-ffw-corporation-announces-quarterly-cash-dividend.html": "2026-12-02"
+    "https://www.globenewswire.com/news-release/2026/12/02/3414267/0/en/correction-ffw-corporation-announces-quarterly-cash-dividend.html": "2026-12-02",
+    "https://www.prnewswire.com/news-releases/oge-energy-corp-board-of-directors-declares-quarterly-dividend-302956159.html": "2026-12-02"
   },
   "tier1_last": {
     "O": "2026-11-30",
@@ -163,7 +164,7 @@
     "DIVO": "2026-11-27",
     "GPIQ": "2026-11-02",
     "MSTY": "2026-11-27",
-    "ULTY": "2026-11-25"
+    "ULTY": "2026-12-02"
   },
   "initialized": true
 }
