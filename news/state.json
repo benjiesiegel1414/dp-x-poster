@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-11-26": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-11-27": {
       "tier1": 2,
       "tier2": 0
@@ -31,11 +27,13 @@
     "2026-12-03": {
       "tier1": 1,
       "tier2": 1
+    },
+    "2026-12-04": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/11/26/3410740/0/en/rogers-sugar-inc-declares-dividend-to-shareholders.html": "2026-11-26",
-    "https://www.globenewswire.com/news-release/2026/11/26/3410740/0/fr/rogers-sugar-inc-d%C3%A9clare-un-dividende-aux-actionnaires.html": "2026-11-26",
     "https://www.globenewswire.com/news-release/2026/11/26/3411044/0/en/hammond-power-solutions-declares-quarterly-dividend.html": "2026-11-27",
     "https://www.prnewswire.com/news-releases/paratus-energy-key-information-relating-to-q3-2026-cash-dividend-302951571.html": "2026-11-27",
     "https://www.prnewswire.com/news-releases/paratus-energy-key-information-relating-to-q3-2026-cash-dividend-302951567.html": "2026-11-27",
