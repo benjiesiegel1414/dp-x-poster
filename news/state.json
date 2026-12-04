@@ -29,7 +29,7 @@
       "tier2": 2
     },
     "2026-12-03": {
-      "tier1": 0,
+      "tier1": 1,
       "tier2": 1
     }
   },
@@ -131,7 +131,8 @@
     "https://www.prnewswire.com/news-releases/mcrae-industries-inc-dividend-declared-302957125.html": "2026-12-03",
     "https://www.prnewswire.com/news-releases/omnicom-declares-dividend-302957383.html": "2026-12-03",
     "https://www.prnewswire.com/news-releases/boyd-gaming-announces-quarterly-dividend-302957361.html": "2026-12-03",
-    "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html": "2026-12-03"
+    "https://www.prnewswire.com/news-releases/meta-announces-quarterly-cash-dividend-302957393.html": "2026-12-03",
+    "https://www.prnewswire.com/news-releases/bluerock-private-real-estate-fund-announces-monthly-distribution-for-december-2026-302957522.html": "2026-12-03"
   },
   "tier1_last": {
     "O": "2026-11-30",
@@ -143,7 +144,7 @@
     "T": "2026-10-09",
     "VZ": "2026-10-09",
     "PG": "2026-10-23",
-    "HD": "2026-09-03",
+    "HD": "2026-12-03",
     "JPM": "2026-10-06",
     "MAIN": "2026-11-06",
     "ARCC": "2026-09-15",
