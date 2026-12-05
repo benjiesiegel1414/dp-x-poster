@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-11-27": {
-      "tier1": 2,
-      "tier2": 0
-    },
     "2026-11-28": {
       "tier1": 0,
       "tier2": 0
@@ -31,21 +27,13 @@
     "2026-12-04": {
       "tier1": 1,
       "tier2": 0
+    },
+    "2026-12-05": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/11/26/3411044/0/en/hammond-power-solutions-declares-quarterly-dividend.html": "2026-11-27",
-    "https://www.prnewswire.com/news-releases/paratus-energy-key-information-relating-to-q3-2026-cash-dividend-302951571.html": "2026-11-27",
-    "https://www.prnewswire.com/news-releases/paratus-energy-key-information-relating-to-q3-2026-cash-dividend-302951567.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411171/0/en/dynacor-announces-december-2026-dividend.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411171/0/fr/dynacor-d%C3%A9clare-son-dividende-pour-d%C3%A9cembre-2026.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411465/0/en/ninepoint-partners-announces-final-november-2026-cash-distributions-for-ninepoint-cash-management-fund-etf-series.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411465/0/fr/partenaires-ninepoint-annonce-la-derni%C3%A8re-distribution-en-esp%C3%A8ces-de-novembre-2026-pour-le-fonds-de-gestion-de-tr%C3%A9sorerie-ninepoint-s%C3%A9rie-fnb.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411464/0/en/fulcrum-therapeutics-declares-special-cash-dividend-in-connection-with-the-proposed-merger-with-slate-medicines.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411389/0/en/christian-dior-2026-interim-dividend.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411389/0/fr/christian-dior-acompte-sur-dividende-2026.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411510/0/en/ninepoint-partners-announces-estimated-annual-2026-capital-gains-distributions-for-etfs-and-etf-series-securities.html": "2026-11-27",
-    "https://www.globenewswire.com/news-release/2026/11/27/3411493/0/en/brookfield-renewable-provides-update-on-simplification-and-declares-quarterly-distribution.html": "2026-11-27",
     "https://www.globenewswire.com/news-release/2026/11/30/3411743/0/en/range-declares-quarterly-dividend.html": "2026-11-30",
     "https://www.globenewswire.com/news-release/2026/11/30/3411754/0/en/chagee-announces-third-quarter-2026-unaudited-financial-results.html": "2026-11-30",
     "https://www.prnewswire.com/news-releases/zim-updates-on-withholding-tax-procedures-on-december-2026-cash-dividend-302952537.html": "2026-11-30",
