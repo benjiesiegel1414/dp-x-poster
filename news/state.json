@@ -30,7 +30,7 @@
     },
     "2026-12-07": {
       "tier1": 0,
-      "tier2": 0
+      "tier2": 1
     }
   },
   "seen": {
@@ -165,7 +165,19 @@
     "https://www.prnewswire.com/news-releases/jll-income-property-trust-declares-december-distribution-to-investors-302959382.html": "2026-12-07",
     "https://www.prnewswire.com/news-releases/nasb-financial-inc-declares-cash-dividends-on-common-stock-302959446.html": "2026-12-07",
     "https://www.prnewswire.com/news-releases/pearl-diver-credit-company-inc-declares-monthly-dividends-302959604.html": "2026-12-07",
-    "https://www.prnewswire.com/news-releases/west-declares-quarterly-dividend-302959687.html": "2026-12-07"
+    "https://www.prnewswire.com/news-releases/west-declares-quarterly-dividend-302959687.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416886/8255/en/hooker-furnishings-declares-quarterly-dividend.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416870/0/en/brady-corporation-elects-board-of-directors-and-declares-regular-dividend-to-shareholders.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416836/0/en/the-mexico-equity-and-income-fund-inc-announces-cash-dividend.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416843/0/en/total-return-securities-fund-announces-year-end-distribution.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416815/0/en/jpmorgan-announces-cash-distributions-for-the-jpmorgan-etfs.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416815/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-pour-les-fnb-jpmorgan.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416766/0/en/progressive-announces-dividend-information-and-2027-annual-meeting-record-date.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416653/0/en/espey-announces-regular-quarterly-dividend-of-0-25-per-share-honors-service-of-director-paul-corr-and-welcomes-jennifer-pickering-to-board.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416635/0/en/park-aerospace-corp-declares-quarterly-cash-dividend.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416259/0/en/solv-energy-announces-special-dividend.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416157/0/en/yieldmax-etfs-announces-distributions-on-msst-nvit-and-test.html": "2026-12-07",
+    "https://www.globenewswire.com/news-release/2026/12/07/3416038/0/en/shell-plc-third-quarter-2026-euro-and-gbp-equivalent-dividend-payments.html": "2026-12-07"
   },
   "tier1_last": {
     "O": "2026-11-30",
