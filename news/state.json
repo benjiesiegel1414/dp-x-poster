@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-11-30": {
-      "tier1": 1,
-      "tier2": 0
-    },
     "2026-12-01": {
       "tier1": 1,
       "tier2": 0
@@ -31,34 +27,13 @@
     "2026-12-07": {
       "tier1": 0,
       "tier2": 1
+    },
+    "2026-12-08": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/11/30/3411743/0/en/range-declares-quarterly-dividend.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3411754/0/en/chagee-announces-third-quarter-2026-unaudited-financial-results.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/zim-updates-on-withholding-tax-procedures-on-december-2026-cash-dividend-302952537.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/the-hanover-insurance-group-inc-increases-quarterly-dividend-to-1-05-per-common-share-302952651.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412313/32299/en/gentex-announces-fourth-quarter-2026-cash-dividend.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3411936/0/en/global-water-resources-declares-monthly-dividend.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3411783/0/en/amplify-etfs-declares-november-income-distributions-for-its-income-etfs.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3411779/0/en/yieldmax-etfs-announces-distributions-on-msst-nvit-and-test.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/aberdeen-investments-us-closed-end-funds-announce-distribution-payment-details-302952979.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/sm-energy-declares-quarterly-cash-dividend-302952944.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/john-hancock-premium-dividend-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302952796.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412451/0/en/epsilon-energy-ltd-announces-quarterly-dividend.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412443/0/en/american-coastal-insurance-corporation-declares-special-cash-dividend-of-0-75-per-share.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412439/0/en/herzfeld-credit-income-fund-inc-announces-distribution-payment.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/wesco-declares-quarterly-dividend-on-common-stock-302953037.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/neuberger-energy-infrastructure-and-income-fund-announces-monthly-distribution-302953109.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/wtb-financial-corporation-declares-special-common-shareholder-dividend-302953092.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-announces-increase-in-distribution-rate-and-declaration-of-next-monthly-distribution-302953128.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/neuberger-high-yield-strategies-fund-announces-monthly-distribution-302953125.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-inc-notice-to-shareholders---sources-of-distribution-under-section-19a-302953120.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/neuberger-real-estate-securities-income-fund-announces-monthly-distribution-302953118.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/invesco-closed-end-funds-declare-dividends-302953102.html": "2026-11-30",
-    "https://www.prnewswire.com/news-releases/harley-davidson-inc-declares-dividend-302953178.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412518/0/en/energy-income-fund-announces-annual-redemption-details.html": "2026-11-30",
-    "https://www.globenewswire.com/news-release/2026/11/30/3412496/0/en/pacific-coast-oil-trust-announces-monthly-net-profits-interest-calculations.html": "2026-11-30",
     "https://www.globenewswire.com/news-release/2026/12/01/3412756/0/en/total-energy-services-inc-announces-dividend.html": "2026-12-01",
     "https://www.globenewswire.com/news-release/2026/12/01/3412703/0/et/aktsiaseltsi-infortar-dividendimakse-ex-p%C3%A4ev.html": "2026-12-01",
     "https://www.globenewswire.com/news-release/2026/12/01/3412703/0/en/dividend-payment-ex-date-of-aktsiaselts-infortar.html": "2026-12-01",
