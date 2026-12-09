@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-01": {
-      "tier1": 1,
-      "tier2": 0
-    },
     "2026-12-02": {
       "tier1": 1,
       "tier2": 2
@@ -31,37 +27,13 @@
     "2026-12-08": {
       "tier1": 1,
       "tier2": 0
+    },
+    "2026-12-09": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/01/3412756/0/en/total-energy-services-inc-announces-dividend.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3412703/0/et/aktsiaseltsi-infortar-dividendimakse-ex-p%C3%A4ev.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3412703/0/en/dividend-payment-ex-date-of-aktsiaselts-infortar.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/nxg-cushing-midstream-energy-fund-nyse-srv-announces-distributions-302953476.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/nxg-nextgen-infrastructure-income-fund-nyse-nxg-announces-distributions-302953444.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/allspring-utilities-and-high-income-fund-erh-cusip-94987e109-important-notice-to-shareholders-302949974.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/doubleline-income-solutions-fund-declares-december-2026-distribution-302953630.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/doubleline-yield-opportunities-fund-declares-december-2026-distribution-302953598.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/doubleline-opportunistic-credit-fund-declares-december-2026-distribution-302953540.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/royce-small-cap-trust-inc-nyse-rvt-declares-fourth-quarter-common-stock-distribution-of-1-254-per-share-302954441.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/royce-micro-cap-trust-inc-nyse-rmt-declares-fourth-quarter-common-stock-distribution-of-1-58-per-share-302954442.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/royce-global-trust-inc-nyse-rgt-declares-year-end-common-stock-distribution-of-3-636-per-share-302954488.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/stewart-information-services-corporation-declares-fourth-quarter-dividend-302954438.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-monthly-distributions-302954499.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302954504.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-funds-declare-quarterly-distributions-302954531.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/calamos-investments-closed-end-funds-nasdaq-chi-chy-csq-cgo-chw-ccd-and-cpz-announce-monthly-distributions-and-required-notifications-of-sources-of-distribution-302954534.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/carrier-board-of-directors-announces-increase-in-quarterly-dividend-to-0-25-per-share-302954529.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/thornburg-income-builder-opportunities-trust-announces-distribution-302954189.html": "2026-12-01",
-    "https://www.prnewswire.com/news-releases/highland-opportunities-and-income-fund-announces-the-regular-monthly-distribution-302954544.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413487/0/en/petrus-resources-declares-monthly-dividend-for-december-2026.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413465/8838/en/rgc-resources-inc-raises-annual-dividend-to-0-91-per-share.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413462/16530/en/guggenheim-investments-announces-december-2026-closed-end-fund-distributions.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413437/0/en/xai-floating-rate-alternative-income-trust-declares-its-monthly-common-shares-distribution-of-0-225-per-share.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413439/0/en/xai-madison-equity-premium-income-fund-declares-its-monthly-distribution-of-0-060-per-share.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413434/0/en/coca-cola-consolidated-doubles-dividend.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413418/8276/en/capital-southwest-announces-quarterly-regular-dividend-for-the-quarter-ending-march-31-2027-and-quarterly-supplemental-dividend-payable-on-march-31-2027.html": "2026-12-01",
-    "https://www.globenewswire.com/news-release/2026/12/01/3413413/0/en/ffw-corporation-announces-quarterly-cash-dividend.html": "2026-12-01",
     "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955027.html": "2026-12-02",
     "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955014.html": "2026-12-02",
     "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-843101255.html": "2026-12-02",
