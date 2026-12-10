@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-02": {
-      "tier1": 1,
-      "tier2": 2
-    },
     "2026-12-03": {
       "tier1": 1,
       "tier2": 1
@@ -31,32 +27,13 @@
     "2026-12-09": {
       "tier1": 2,
       "tier2": 0
+    },
+    "2026-12-10": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955027.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/paratus-energy-ex-dividend-usd-0-22-per-share-today-302955014.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-843101255.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/bmo-financial-group-increases-common-share-dividend-by-6-cents-from-the-prior-quarter-up-6-percent-from-the-prior-year-302955290.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-886745163.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-302954676.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/enbridge-inc-announces-3-quarterly-dividend-increase-for-2027-894536785.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/enbridge-inc-announces-3-quarterly-dividend-increase-for-2027-302954535.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/deere--company-announces-quarterly-dividend-302955755.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/general-dynamics-board-declares-dividend-302955836.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/diamondrock-hospitality-declares-fourth-quarter-dividend-302955840.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/choiceone-financial-announces-cash-dividends-302955764.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/first-united-corporation-announces-first-quarter-2027-dividend-302955972.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/eqb-reports-fourth-quarter-and-fiscal-2026-results-with-record-revenues-including-a-full-quarter-contribution-from-pc-financial-and-announces-dividend-increase-302955951.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/prologis-declares-quarterly-dividend-302956007.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/microsoft-announces-quarterly-dividend-302956002.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414376/35905/en/sprott-focus-trust-inc-nasdaq-fund-declares-fourth-quarter-common-stock-distribution-of-0-7843-per-share.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414346/0/en/eversource-energy-declares-common-dividend.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414330/9057/en/pennantpark-investment-corporation-announces-monthly-distribution-of-0-08-per-share.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414332/0/en/pennantpark-floating-rate-capital-ltd-announces-monthly-distribution-of-0-0817-per-share.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414280/0/en/friedman-industries-incorporated-announces-cash-dividend.html": "2026-12-02",
-    "https://www.globenewswire.com/news-release/2026/12/02/3414267/0/en/correction-ffw-corporation-announces-quarterly-cash-dividend.html": "2026-12-02",
-    "https://www.prnewswire.com/news-releases/oge-energy-corp-board-of-directors-declares-quarterly-dividend-302956159.html": "2026-12-02",
     "https://www.prnewswire.com/news-releases/brp-presents-its-third-quarter-results-for-fiscal-year-2027-302956185.html": "2026-12-03",
     "https://www.prnewswire.com/news-releases/oci-announces-net-exchange-ratio-and-convenes-egm-302957329.html": "2026-12-03",
     "https://www.prnewswire.com/news-releases/wec-energy-group-announces-plan-to-increase-dividend-by-7-1-percent-302957334.html": "2026-12-03",
