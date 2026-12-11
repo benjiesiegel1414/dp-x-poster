@@ -30,7 +30,7 @@
     },
     "2026-12-11": {
       "tier1": 0,
-      "tier2": 0
+      "tier2": 1
     }
   },
   "seen": {
@@ -158,7 +158,8 @@
     "https://www.globenewswire.com/news-release/2026/12/10/3419632/12581/en/adamas-trust-declares-fourth-quarter-2026-common-stock-dividend-of-0-30-per-share-and-preferred-stock-dividends.html": "2026-12-11",
     "https://www.globenewswire.com/news-release/2026/12/10/3419620/0/en/tfi-international-declares-increased-quarterly-dividend.html": "2026-12-11",
     "https://www.globenewswire.com/news-release/2026/12/10/3419620/0/fr/tfi-international-d%C3%A9clare-un-dividende-trimestriel-major%C3%A9.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419615/0/en/monolithic-power-systems-announces-fourth-quarter-2026-dividend.html": "2026-12-11"
+    "https://www.globenewswire.com/news-release/2026/12/10/3419615/0/en/monolithic-power-systems-announces-fourth-quarter-2026-dividend.html": "2026-12-11",
+    "https://www.prnewswire.com/news-releases/pge-sets-dates-for-quarterly-stock-dividends-302962904.html": "2026-12-11"
   },
   "tier1_last": {
     "O": "2026-11-30",
