@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-04": {
-      "tier1": 1,
-      "tier2": 0
-    },
     "2026-12-05": {
       "tier1": 0,
       "tier2": 0
@@ -31,34 +27,13 @@
     "2026-12-11": {
       "tier1": 0,
       "tier2": 1
+    },
+    "2026-12-12": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/sabine-royalty-trust-announces-monthly-cash-distribution-for-december-2026-302957444.html": "2026-12-04",
-    "https://www.prnewswire.com/news-releases/academy-sports--outdoors-announces-quarterly-cash-dividend-302957359.html": "2026-12-04",
-    "https://www.prnewswire.com/news-releases/american-water-announces-quarterly-dividend-302958073.html": "2026-12-04",
-    "https://www.prnewswire.com/news-releases/alliancebernstein-global-high-income-fund-inc-monthly-and-special-distributions-302958193.html": "2026-12-04",
-    "https://www.prnewswire.com/news-releases/centerpoint-energy-increases-dividend-and-declares-regular-common-stock-dividend-of-0-2500-per-share-302958389.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415896/0/fr/agf-d%C3%A9clare-le-total-de-son-actif-g%C3%A9r%C3%A9-et-de-ses-actifs-donnant-droit-%C3%A0-des-commissions-pour-novembre-2026.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415897/0/en/agf-reports-november-2026-assets-under-management-and-fee-earning-assets.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415875/8168/en/omega-flex-inc-announces-regular-quarterly-dividend-for-the-fourth-quarter-2026.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415846/0/en/mulvihill-enhanced-split-preferred-share-etf-declares-monthly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415848/0/en/mulvihill-premium-yield-fund-declares-monthly-distribution-for-its-etf-class.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415854/0/en/mulvihill-split-capital-share-etf-declares-monthly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415855/0/en/mulvihill-corporate-bond-fund-declares-monthly-distribution-for-its-etf-class.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415856/0/en/mulvihill-canadian-bank-etf-declares-monthly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415857/0/en/mulvihill-split-preferred-share-etf-declares-monthly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415858/0/en/mulvihill-canadian-bank-enhanced-yield-etf-declares-monthly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415826/0/en/estimated-annual-reinvested-capital-gains-distributions-for-etfs.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/fr/argan-annonce-la-mise-en-paiement-d-une-distribution-exceptionnelle-de-11-euros-par-action.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415797/0/en/argan-announces-the-payment-of-an-exceptional-distribution-of-11-per-share.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415779/0/en/absecon-bancorp-declares-fourth-quarter-cash-dividend-of-1-20-per-share.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415774/0/en/national-fuel-declares-quarterly-dividend.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415630/0/en/simplify-provides-estimated-capital-gain-distribution-information-for-2026.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415531/8875/en/northrim-bancorp-inc-declares-quarterly-cash-dividend-of-0-17-per-share.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415513/12740/en/douglas-dynamics-declares-quarterly-cash-dividend.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415494/0/en/global-indemnity-group-llc-announces-quarterly-distribution.html": "2026-12-04",
-    "https://www.globenewswire.com/news-release/2026/12/04/3415444/0/en/sachem-capital-corp-announces-preferred-dividend.html": "2026-12-04",
     "https://www.prnewswire.com/news-releases/alexandria-real-estate-equities-inc-declares-cash-dividend-of-0-72-per-common-share-for-4q26--302958654.html": "2026-12-07",
     "https://www.prnewswire.com/news-releases/oppfi-announces-0-30-per-share-special-dividend-302959155.html": "2026-12-07",
     "https://www.prnewswire.com/news-releases/four-of-canadas-big-banks-raise-dividends-as-the-bank-of-canada-prepares-its-final-2026-rate-call-302959292.html": "2026-12-07",
