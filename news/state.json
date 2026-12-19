@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-11": {
-      "tier1": 0,
-      "tier2": 1
-    },
     "2026-12-12": {
       "tier1": 0,
       "tier2": 0
@@ -31,32 +27,13 @@
     "2026-12-18": {
       "tier1": 1,
       "tier2": 0
+    },
+    "2026-12-19": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/11/3419736/0/en/dividend-declaration.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419675/0/en/firm-capital-mortgage-investment-corporation-announces-a-special-dividend-bringing-the-2026-ytd-total-to-0-961-share.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419676/0/en/bird-construction-announces-50-dividend-increase-and-recognition-as-one-of-canada-s-top-100-employers-for-2027.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419651/0/en/ryman-hospitality-properties-inc-declares-fourth-quarter-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419649/8153/en/balchem-corporation-announces-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419644/12418/en/atn-board-declares-quarterly-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419635/0/en/chatham-lodging-declares-quarterly-dividends.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419632/12581/en/adamas-trust-declares-fourth-quarter-2026-common-stock-dividend-of-0-30-per-share-and-preferred-stock-dividends.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419620/0/en/tfi-international-declares-increased-quarterly-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419620/0/fr/tfi-international-d%C3%A9clare-un-dividende-trimestriel-major%C3%A9.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/10/3419615/0/en/monolithic-power-systems-announces-fourth-quarter-2026-dividend.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/pge-sets-dates-for-quarterly-stock-dividends-302962904.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/kulicke--soffa-declares-quarterly-dividend-of-0-205--302964172.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/abbott-increases-quarterly-dividend-for-55th-consecutive-year-302964629.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/pardee-resources-company-special-dividend-302964623.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/lennox-declares-quarterly-dividend-and-announces-annual-meeting-302964673.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420195/35903/en/mondel%C4%93z-international-declares-regular-quarterly-dividend-of-0-52-per-share.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/11/3419849/0/en/applied-materials-announces-cash-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/11/3419850/0/en/agf-management-limited-declares-fourth-quarter-2026-dividend.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/11/3419850/0/fr/la-soci%C3%A9t%C3%A9-de-gestion-agf-limit%C3%A9e-d%C3%A9clare-un-dividende-pour-le-quatri%C3%A8me-trimestre-de-2026.html": "2026-12-11",
-    "https://www.globenewswire.com/news-release/2026/12/11/3419797/37420/en/mcewen-reports-improving-operating-performance-during-q4.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/shareholder-returns-kept-climbing-in-the-week-the-fed-lifted-rates-302964783.html": "2026-12-11",
-    "https://www.prnewswire.com/news-releases/mcap-inc-announces-0-10-quarterly-dividend-per-share-302964878.html": "2026-12-11",
     "https://www.globenewswire.com/news-release/2026/12/11/3420279/0/en/cvb-financial-corp-announces-10-increase-in-quarterly-cash-dividend.html": "2026-12-12",
     "https://www.globenewswire.com/news-release/2026/12/11/3420273/0/en/arrowmark-financial-corp-announces-monthly-cash-distribution-of-0-15-per-share-for-december-2026.html": "2026-12-12",
     "https://www.globenewswire.com/news-release/2026/12/11/3420272/0/en/transalta-declares-dividends.html": "2026-12-12",
