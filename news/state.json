@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-12": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-13": {
       "tier1": 0,
       "tier2": 0
@@ -31,17 +27,13 @@
     "2026-12-19": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-20": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/11/3420279/0/en/cvb-financial-corp-announces-10-increase-in-quarterly-cash-dividend.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420273/0/en/arrowmark-financial-corp-announces-monthly-cash-distribution-of-0-15-per-share-for-december-2026.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420272/0/en/transalta-declares-dividends.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420261/0/en/alerus-financial-corporation-declares-cash-dividend-on-common-shares.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420259/16530/en/avk-announces-supplemental-distribution.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/11/3420249/0/en/ingredion-incorporated-declares-quarterly-dividend-of-0-83-per-share.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/12/3420319/0/fr/ingredion-incorporated-d%C3%A9clare-un-dividende-trimestriel-de-0-83-par-action.html": "2026-12-12",
-    "https://www.globenewswire.com/news-release/2026/12/12/3420319/0/de/ingredion-incorporated-beschlie%C3%9Ft-quartalsdividende-von-0-83-usd-je-aktie.html": "2026-12-12",
     "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html": "2026-12-14",
     "https://www.globenewswire.com/news-release/2026/12/14/3421126/0/en/aecon-consolidates-and-extends-credit-facilities-into-1-billion-syndicated-revolving-credit-facility-and-announces-next-quarterly-dividend.html": "2026-12-14",
     "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html": "2026-12-14",
