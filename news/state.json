@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-14": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-15": {
       "tier1": 0,
       "tier2": 0
@@ -31,13 +27,13 @@
     "2026-12-21": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-22": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/ares-dynamic-credit-allocation-fund-declares-a-monthly-distribution-of-0-1125-per-share-302966907.html": "2026-12-14",
-    "https://www.globenewswire.com/news-release/2026/12/14/3421126/0/en/aecon-consolidates-and-extends-credit-facilities-into-1-billion-syndicated-revolving-credit-facility-and-announces-next-quarterly-dividend.html": "2026-12-14",
-    "https://www.prnewswire.com/news-releases/invesco-mortgage-capital-inc-december-2026-dividend-announcement-and-november-financial-update-302966950.html": "2026-12-14",
-    "https://www.prnewswire.com/news-releases/att-declares-dividends-on-common-and-preferred-shares-302966829.html": "2026-12-14",
     "https://www.globenewswire.com/news-release/2026/12/14/3421239/0/en/nvent-increases-quarterly-dividend.html": "2026-12-15",
     "https://www.globenewswire.com/news-release/2026/12/14/3421227/8155/en/village-super-market-inc-declares-quarterly-dividend-and-expands-share-repurchase-program.html": "2026-12-15",
     "https://www.globenewswire.com/news-release/2026/12/14/3421226/15800/en/heartland-express-inc-declares-regular-quarterly-dividend.html": "2026-12-15",
