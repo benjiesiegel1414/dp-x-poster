@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-15": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-16": {
       "tier1": 1,
       "tier2": 1
@@ -31,55 +27,13 @@
     "2026-12-22": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-23": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/14/3421239/0/en/nvent-increases-quarterly-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/14/3421227/8155/en/village-super-market-inc-declares-quarterly-dividend-and-expands-share-repurchase-program.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/14/3421226/15800/en/heartland-express-inc-declares-regular-quarterly-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/14/3421203/0/en/japan-smaller-capitalization-fund-inc-announces-0-03251-short-term-capital-gains-distribution-and-0-83239-long-term-capital-gains-distribution.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/14/3421198/10410/en/greystone-housing-impact-investors-lp-announces-regular-quarterly-cash-distribution.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421346/0/en/phx-energy-services-corp-announces-quarterly-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421399/0/en/yieldmax-etfs-announces-weekly-distributions-for-group-1-etfs.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/opera-announces-semi-annual-cash-dividend-of-0-40-per-share-302967626.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/safehold-declares-fourth-quarter-2026-common-stock-dividend-302963865.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/touchmark-bancshares-inc-announces-name-change-of-touchmark-national-bank-and-declares-annual-cash-dividend-of-0-65-per-share-302967237.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/first-bancorp-announces-cash-dividend-302961099.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/american-share-insurance-returns-4-million-to-members-in-2026-302967871.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/caterpillar-inc-maintains-dividend-302967897.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421786/0/en/allied-announces-december-2026-distribution.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421777/0/en/acme-united-corporation-board-approves-cash-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421646/0/en/newlake-capital-partners-declares-fourth-quarter-2026-common-stock-dividend-of-0-43-per-share.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421574/0/en/sienna-announces-december-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421482/0/en/doman-building-materials-group-ltd-announces-quarterly-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421500/0/en/sunrise-realty-trust-announces-second-stub-period-dividend-for-the-fourth-quarter-2026-following-completion-of-merger.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421509/0/en/sofi-announces-monthly-distributions-on-thta-10-00.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421406/0/en/storagevault-announces-quarterly-dividend-for-q4-2026.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421426/0/en/flagship-communities-real-estate-investment-trust-announces-december-2026-cash-distribution.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/the-taiwan-fund-inc-declares-distributions-302968231.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/nucor-announces-increase-in-cash-dividend-302968109.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/bluerock-homes-trust-bhm-announces-fourth-quarter-dividends-on-common-stock-302968086.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/eastgroup-properties-announces-188th-consecutive-quarterly-cash-dividend-302968345.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/preformed-line-products-announces-quarterly-dividend-and-second-consecutive-annual-dividend-increase-302968131.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/huntington-bancshares-incorporated-declares-cash-dividend-on-its-series-i-preferred-stock-302968394.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/camden-national-corporation-increases-quarterly-dividend-302968093.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/fulton-financial-corporation-announces-increased-common-stock-dividend-preferred-stock-dividend-and-200-million-repurchase-program-302968372.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/neuberger-municipal-fund-announces-monthly-distribution-302968288.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/thor-industries-announces-regular-quarterly-dividend-302968184.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/bsr-reit-announces-december-2026-cash-distribution-302967454.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-funds-declare-distributions-for-january-february-and-march-2027-302968483.html": "2026-12-15",
-    "https://www.prnewswire.com/news-releases/skydance-declares-quarterly-cash-dividend-302968516.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422223/0/en/brookfield-global-infrastructure-securities-income-fund-announces-quarterly-distribution.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422200/0/en/peyto-exploration-development-corp-confirms-monthly-dividend-for-january-15-2027.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422203/0/en/farmers-merchants-bancorp-inc-declares-2026-fourth-quarter-cash-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422175/8094/en/dime-commercial-bancshares-declares-quarterly-cash-dividend-for-common-stock.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422161/0/en/ready-capital-corporation-declares-fourth-quarter-2026-dividends.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422145/0/en/afc-announces-dividend-for-the-fourth-quarter-2026-and-new-5-0-million-share-repurchase-program.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422133/0/en/freehold-royalties-declares-dividend-for-december-2026.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422134/0/en/global-water-resources-transitions-to-quarterly-dividend-and-declares-first-quarter-2027-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3422043/32443/en/iradimed-announces-special-cash-dividend-of-1-00-per-share.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421974/0/en/worthington-enterprises-declares-quarterly-dividend.html": "2026-12-15",
-    "https://www.globenewswire.com/news-release/2026/12/15/3421945/0/en/newtekone-inc-declares-dividends-on-common-stock-and-series-b-preferred-shares.html": "2026-12-15",
     "https://www.prnewswire.com/news-releases/veralto-announces-increase-in-quarterly-dividend-302968544.html": "2026-12-16",
     "https://www.prnewswire.com/news-releases/parke-bancorp-inc-announces-cash-dividend-302968113.html": "2026-12-16",
     "https://www.globenewswire.com/news-release/2026/12/16/3422593/0/en/smartcentres-declares-distribution-for-december-2026.html": "2026-12-16",
@@ -205,7 +159,8 @@
     "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-opportunity-fund-inc-fof-notification-of-sources-of-distribution-under-section-19a-302974019.html": "2026-12-22",
     "https://www.prnewswire.com/news-releases/cohen--steers-infrastructure-fund-inc-utf-notification-of-sources-of-distribution-under-section-19a-302974018.html": "2026-12-22",
     "https://www.prnewswire.com/news-releases/cohen--steers-total-return-realty-fund-inc-rfi-notification-of-sources-of-distribution-under-section-19a-302974015.html": "2026-12-22",
-    "https://www.prnewswire.com/news-releases/cohen--steers-reit-and-preferred-and-income-fund-inc-rnp-notification-of-sources-of-distribution-under-section-19a-302974010.html": "2026-12-22"
+    "https://www.prnewswire.com/news-releases/cohen--steers-reit-and-preferred-and-income-fund-inc-rnp-notification-of-sources-of-distribution-under-section-19a-302974010.html": "2026-12-22",
+    "https://www.prnewswire.com/news-releases/hull-tactical-us-etf-announces-estimated-2026-capital-gains-distribution-302973962.html": "2026-12-23"
   },
   "tier1_last": {
     "O": "2026-11-30",
