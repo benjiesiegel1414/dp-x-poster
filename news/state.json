@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-16": {
-      "tier1": 1,
-      "tier2": 1
-    },
     "2026-12-17": {
       "tier1": 0,
       "tier2": 0
@@ -31,30 +27,13 @@
     "2026-12-23": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-24": {
+      "tier1": 1,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/veralto-announces-increase-in-quarterly-dividend-302968544.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/parke-bancorp-inc-announces-cash-dividend-302968113.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3422593/0/en/smartcentres-declares-distribution-for-december-2026.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3422499/0/en/southern-michigan-bancorp-inc-declares-cash-dividend.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3422478/0/en/chicago-atlantic-real-estate-finance-declares-common-stock-dividend-of-0-47-for-the-fourth-quarter-of-2026.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3422445/0/en/yieldmax-etfs-announces-weekly-distributions-for-group-2-etfs.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423066/0/en/brandywine-realty-trust-announces-quarterly-common-dividend-and-confirms-fourth-quarter-2026-earnings-release-and-conference-call.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423054/0/en/first-financial-corporation-increases-quarterly-dividend-12-5.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423005/0/en/vornado-declares-common-dividend-of-74-per-share.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/firstenergy-corp-declares-common-stock-dividend-of-46-5-cents-per-share-302969783.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/bank-of-america-declares-preferred-stock-dividends-payable-in-january-and-february-2027-302969781.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/scholastic-corporation-announces-third-quarter-dividend-302969681.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/investar-holding-corporation-declares-quarterly-common-and-preferred-stock-cash-dividends-302969929.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423145/0/en/host-hotels-resorts-announces-fourth-quarter-dividend-and-special-dividend-on-common-stock.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423146/1924/en/toll-brothers-announces-cash-dividend.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423147/0/en/winnebago-industries-board-of-directors-approves-quarterly-cash-dividend.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423150/0/en/americold-realty-trust-inc-declares-fourth-quarter-2026-dividend.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423135/0/en/methode-electronics-board-approves-dividend.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423137/0/en/lineage-inc-declares-dividend-for-fourth-quarter-2026.html": "2026-12-16",
-    "https://www.globenewswire.com/news-release/2026/12/16/3423110/0/en/great-southern-bancorp-inc-announces-quarterly-dividend-of-0-43-per-common-share.html": "2026-12-16",
-    "https://www.prnewswire.com/news-releases/bce-reports-results-of-series-ak-and-al-preferred-share-conversions-302969980.html": "2026-12-16",
     "https://www.prnewswire.com/news-releases/landisgyr-provides-update-on-strategic-roadmap-302970602.html": "2026-12-17",
     "https://www.prnewswire.com/news-releases/landisgyr-provides-update-on-strategic-roadmap-302970595.html": "2026-12-17",
     "https://www.prnewswire.com/news-releases/boyd-group-services-inc-announces-fourth-quarter-2026-cash-dividend-302968563.html": "2026-12-17",
@@ -162,7 +141,20 @@
     "https://www.prnewswire.com/news-releases/cohen--steers-reit-and-preferred-and-income-fund-inc-rnp-notification-of-sources-of-distribution-under-section-19a-302974010.html": "2026-12-22",
     "https://www.prnewswire.com/news-releases/hull-tactical-us-etf-announces-estimated-2026-capital-gains-distribution-302973962.html": "2026-12-23",
     "https://www.prnewswire.com/news-releases/lazard-global-total-return-and-income-fund-declares-monthly-distribution-and-issues-estimated-sources-of-the-distribution-announced-in-november-302974610.html": "2026-12-23",
-    "https://www.prnewswire.com/news-releases/cadiz-inc-declares-quarterly-dividend-for-q4-2026-on-series-a-cumulative-perpetual-preferred-stock-302974555.html": "2026-12-23"
+    "https://www.prnewswire.com/news-releases/cadiz-inc-declares-quarterly-dividend-for-q4-2026-on-series-a-cumulative-perpetual-preferred-stock-302974555.html": "2026-12-23",
+    "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/24/3427265/0/en/capstone-asset-management-inc-announces-2026-annual-notional-distributions-for-etf-series-of-capstone-funds.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/23/3427094/0/en/ninepoint-partners-announces-revised-december-2026-monthly-cash-distributions-for-certain-etfs-and-etf-series-securities.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/23/3426746/0/en/vanguard-investments-canada-announces-final-2026-annual-capital-gains-distributions-for-the-vanguard-etfs-vbu-vbg-vgab-and-vcor.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/23/3426746/0/fr/placements-vanguard-canada-annonce-les-distributions-annuelles-d%C3%A9finitives-des-gains-en-capital-des-fnb-vanguard-mc-vbu-vbg-vgab-et-vcor-pour-2026.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/23/3426664/0/en/yieldmax-etfs-announces-weekly-distributions-for-group-2-etfs.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426509/0/en/ninepoint-partners-announces-december-2026-monthly-cash-distributions-for-its-etfs-and-etf-series-securities.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/en/canoe-financial-announces-an-estimated-special-non-cash-distribution-for-canoe-eit-income-fund.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/fr/la-financi%C3%A8re-canoe-annonce-une-distribution-sp%C3%A9ciale-autre-qu-en-esp%C3%A8ces-estimative-pour-le-fonds-de-revenu-canoe-eit.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426491/0/en/ninepoint-partners-announces-estimated-december-2026-special-year-end-and-annual-notional-distributions-for-its-etfs-and-etf-series-securities.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-estim%C3%A9es-pour-les-fnb-jpmorgan.html": "2026-12-24",
+    "https://www.globenewswire.com/news-release/2026/12/22/3426318/0/en/ft-portfolios-canada-co-announces-distribution-for-its-exchange-traded-funds.html": "2026-12-24"
   },
   "tier1_last": {
     "O": "2026-11-30",
@@ -186,7 +178,7 @@
     "DIVO": "2026-11-27",
     "GPIQ": "2026-12-01",
     "MSTY": "2026-12-10",
-    "ULTY": "2026-12-09"
+    "ULTY": "2026-12-23"
   },
   "initialized": true
 }
