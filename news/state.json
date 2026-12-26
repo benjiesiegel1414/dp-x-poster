@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-18": {
-      "tier1": 1,
-      "tier2": 0
-    },
     "2026-12-19": {
       "tier1": 0,
       "tier2": 0
@@ -31,47 +27,13 @@
     "2026-12-25": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-26": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/18/3424163/0/en/boundless-bio-provides-update-on-the-post-reverse-stock-split-trading-date.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/hyperscale-data-declares-monthly-cash-dividend-of-0-2708333-per-share-of-13-00-series-d-cumulative-redeemable-perpetual-preferred-stock-302969076.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/permrock-royalty-trust-declares-monthly-cash-distribution-302971044.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424240/21305/en/the-ensign-group-inc-increases-quarterly-dividend-to-0-0675-per-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424319/0/en/the-gdl-fund-declares-extra-distribution-of-0-08-results-in-total-distributions-of-0-20-in-fourth-quarter-versus-0-12-in-fourth-quarter-2025-full-year-distribution-for-2026-is-0-56.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424320/0/en/gabelli-global-utility-income-trust-declares-extra-distribution-of-0-38.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424285/22558/en/streamex-corp-announces-november-2026-yield-dividend-distribution-for-gldy.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/centerspace-declares-fourth-quarter-2026-dividend-302971443.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/cross-timbers-royalty-trust-declares-december-cash-distribution-302971334.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/san-juan-basin-royalty-trust-declares-no-cash-distribution-for-december-2026-302971428.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/allspring-closed-end-funds-declare-monthly-distributions-302970274.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424569/0/en/alaris-equity-partners-income-trust-declares-q4-distribution.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424567/0/en/kering-interim-dividend-for-the-2026-financial-year.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424567/0/fr/kering-acompte-sur-dividende-au-titre-de-l-exercice-2026.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424371/0/en/savaria-declares-monthly-dividend.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424371/0/fr/savaria-d%C3%A9clare-son-dividende-mensuel.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424372/0/en/financial-15-split-corp-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424374/0/en/income-financial-declares-monthly-distribution.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424375/0/en/canadian-life-companies-split-corp-declares-class-a-preferred-share-dividend.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424376/0/en/us-financial-15-split-corp-preferred-dividend-declared.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424379/0/en/canadian-banc-corp-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424380/0/en/dividend-15-split-corp-ii-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424381/0/en/north-american-financial-15-split-corp-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424382/0/en/dividend-15-split-corp-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424383/0/en/commerce-split-monthly-payments-declared-for-capital-share-and-preferred-shares.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424385/0/en/monthly-distribution-declared-for-quadravest-preferred-split-share-etf.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424387/0/en/dividend-select-15-corp-declares-monthly-dividend.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424388/0/en/m-split-corp-monthly-dividend-declared-for-class-i-and-class-ii-preferred-shares.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424389/0/en/prime-dividend-corp-monthly-dividend-declaration-for-class-a-preferred-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424391/0/en/tdb-split-corp-regular-monthly-dividend-declaration-for-class-a-priority-equity-share.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424342/0/en/gabelli-dividend-income-trust-declares-extra-distribution-of-0-27-results-in-total-distributions-of-0-72-in-fourth-quarter-versus-0-42-in-fourth-quarter-2025-full-year-distribution.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/capitol-federal-financial-inc-announces-special-dividend-and-stock-buyback-update-302972015.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/mosaic-announces-quarterly-dividend-of-0-22-per-share-302971867.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/starwood-property-trust-announces-0-33-per-share-dividend-for-fourth-quarter-2026--302972042.html": "2026-12-18",
-    "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424746/0/en/purpose-investments-inc-announces-additional-december-2026-distributions.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424746/0/fr/investissements-purpose-annonce-des-distributions-suppl%C3%A9mentaires-de-d%C3%A9cembre-2026.html": "2026-12-18",
-    "https://www.globenewswire.com/news-release/2026/12/18/3424741/0/en/urbanfund-corp-declares-dividend.html": "2026-12-18",
     "https://www.globenewswire.com/news-release/2026/12/19/3424766/0/en/high-arctic-announces-return-of-capital-and-distribution-dates.html": "2026-12-19",
     "https://www.prnewswire.com/news-releases/max-stock-announces-immediate-report-of-a-cash-dividend-302972622.html": "2026-12-21",
     "https://www.globenewswire.com/news-release/2026/12/21/3424877/0/en/q2-2026-dividend-exchange-rate.html": "2026-12-21",
@@ -128,7 +90,8 @@
     "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html": "2026-12-24",
     "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-estim%C3%A9es-pour-les-fnb-jpmorgan.html": "2026-12-24",
     "https://www.globenewswire.com/news-release/2026/12/22/3426318/0/en/ft-portfolios-canada-co-announces-distribution-for-its-exchange-traded-funds.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html": "2026-12-25"
+    "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html": "2026-12-25",
+    "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html": "2026-12-26"
   },
   "tier1_last": {
     "O": "2026-11-30",
