@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-19": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-20": {
       "tier1": 0,
       "tier2": 0
@@ -31,10 +27,13 @@
     "2026-12-26": {
       "tier1": 0,
       "tier2": 0
+    },
+    "2026-12-27": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/19/3424766/0/en/high-arctic-announces-return-of-capital-and-distribution-dates.html": "2026-12-19",
     "https://www.prnewswire.com/news-releases/max-stock-announces-immediate-report-of-a-cash-dividend-302972622.html": "2026-12-21",
     "https://www.globenewswire.com/news-release/2026/12/21/3424877/0/en/q2-2026-dividend-exchange-rate.html": "2026-12-21",
     "https://www.globenewswire.com/news-release/2026/12/21/3425004/0/en/yieldmax-etfs-announces-distributions-on-msst-nvit-and-test.html": "2026-12-21",
