@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-21": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-22": {
       "tier1": 0,
       "tier2": 0
@@ -31,32 +27,13 @@
     "2026-12-28": {
       "tier1": 1,
       "tier2": 0
+    },
+    "2026-12-29": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/max-stock-announces-immediate-report-of-a-cash-dividend-302972622.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3424877/0/en/q2-2026-dividend-exchange-rate.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425004/0/en/yieldmax-etfs-announces-distributions-on-msst-nvit-and-test.html": "2026-12-21",
-    "https://www.prnewswire.com/news-releases/united-bancorporation-of-alabama-inc-declares-semiannual-dividend-and-special-one-time-dividend-302972443.html": "2026-12-21",
-    "https://www.prnewswire.com/news-releases/leifras-co-ltd-sets-ads-record-date-for-potential-dividend-for-the-fiscal-year-ending-december-31-2026-302972780.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425176/6141/en/riverview-bancorp-declares-48th-consecutive-quarterly-cash-dividend.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425142/0/en/solv-energy-announces-final-per-share-amount-of-special-dividend.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425050/0/en/agf-investments-announces-estimated-december-cash-distributions-for-agf-investments-etfs-for-2026.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425051/0/fr/placements-agf-annonce-les-distributions-estim%C3%A9es-en-esp%C3%A8ces-de-d%C3%A9cembre-2026-pour-les-fnb-de-placements-agf.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425054/0/en/dynacor-announces-january-2027-dividend.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425054/0/fr/dynacor-d%C3%A9clare-son-dividende-pour-janvier-2027.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425446/0/en/mullen-group-ltd-announces-declaration-of-monthly-dividend.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425537/0/fr/soci%C3%A9t%C3%A9-%C3%A0-capital-scind%C3%A9-leaders-canadiens-%C3%A0-grande-capitalisation-d%C3%A9clare-une-distribution.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425536/0/en/canadian-large-cap-leaders-split-corp-declares-distribution.html": "2026-12-21",
-    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302973118.html": "2026-12-21",
-    "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425694/0/en/orca-announces-cash-distribution-to-shareholders.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425692/0/en/purpose-investments-inc-announces-2026-final-annual-capital-gain-distributions-for-purpose-mutual-funds-limited.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425692/0/fr/investissements-purpose-inc-annonce-les-distributions-annuelles-d%C3%A9finitives-de-gains-en-capital-2026-de-purpose-mutual-funds-limited.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425661/0/en/servisfirst-bancshares-inc-increases-quarterly-cash-dividend-by-16.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425662/0/en/pathfinder-bancorp-inc-declares-dividend.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425625/0/en/vanguard-announces-estimated-cash-distributions-for-the-vanguard-etfs.html": "2026-12-21",
-    "https://www.globenewswire.com/news-release/2026/12/21/3425625/0/fr/vanguard-annonce-les-distributions-en-esp%C3%A8ces-estim%C3%A9es-pour-les-fnb-vanguard.html": "2026-12-21",
     "https://www.prnewswire.com/news-releases/rlx-technology-announces-cash-dividend-302973403.html": "2026-12-22",
     "https://www.globenewswire.com/news-release/2026/12/22/3425835/0/en/yieldmax-etfs-announces-weekly-distributions-for-group-1-etfs.html": "2026-12-22",
     "https://www.prnewswire.com/news-releases/boardwalk-reit-announces-special-distribution-302973275.html": "2026-12-22",
@@ -91,7 +68,12 @@
     "https://www.globenewswire.com/news-release/2026/12/22/3426318/0/en/ft-portfolios-canada-co-announces-distribution-for-its-exchange-traded-funds.html": "2026-12-24",
     "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html": "2026-12-25",
     "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html": "2026-12-26",
-    "https://www.prnewswire.com/news-releases/alliancebernstein-closed-end-funds-announce-distribution-rates-302975441.html": "2026-12-28"
+    "https://www.prnewswire.com/news-releases/alliancebernstein-closed-end-funds-announce-distribution-rates-302975441.html": "2026-12-28",
+    "https://www.prnewswire.com/news-releases/infrastructure-capital-announces-dividend-increases-for-the-infrastructure-capital---bond-income-etf-bnds-equity-income-etf-icap-small-cap-income-etf-scap-and-nasdaq-option-income-etf-qvol-302975975.html": "2026-12-29",
+    "https://www.prnewswire.com/news-releases/fundstrat-capital-announces-december-2026-monthly-distribution-for-the-fundstrat-granny-shots-us-large-cap--income-etf-nyse-grni-302975870.html": "2026-12-29",
+    "https://www.prnewswire.com/news-releases/fmc-corporation-suspends-quarterly-dividend-to-reinforce-liquidity-reaffirms-fourth-quarter-2026-adjusted-ebitda-outlook-302973183.html": "2026-12-29",
+    "https://www.prnewswire.com/news-releases/john-hancock-closed-end-fund-preferred-income-fund-declares-monthly-distribution-302973118.html": "2026-12-29",
+    "https://www.prnewswire.com/news-releases/leifras-co-ltd-sets-ads-record-date-for-potential-dividend-for-the-fiscal-year-ending-december-31-2026-302972780.html": "2026-12-29"
   },
   "tier1_last": {
     "O": "2026-11-30",
