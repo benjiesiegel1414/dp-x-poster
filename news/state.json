@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-24": {
-      "tier1": 2,
-      "tier2": 0
-    },
     "2026-12-25": {
       "tier1": 0,
       "tier2": 0
@@ -31,22 +27,13 @@
     "2026-12-31": {
       "tier1": 2,
       "tier2": 0
+    },
+    "2027-01-01": {
+      "tier1": 4,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/24/3427265/0/en/capstone-asset-management-inc-announces-2026-annual-notional-distributions-for-etf-series-of-capstone-funds.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/23/3427094/0/en/ninepoint-partners-announces-revised-december-2026-monthly-cash-distributions-for-certain-etfs-and-etf-series-securities.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/23/3426746/0/en/vanguard-investments-canada-announces-final-2026-annual-capital-gains-distributions-for-the-vanguard-etfs-vbu-vbg-vgab-and-vcor.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/23/3426746/0/fr/placements-vanguard-canada-annonce-les-distributions-annuelles-d%C3%A9finitives-des-gains-en-capital-des-fnb-vanguard-mc-vbu-vbg-vgab-et-vcor-pour-2026.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/23/3426664/0/en/yieldmax-etfs-announces-weekly-distributions-for-group-2-etfs.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426509/0/en/ninepoint-partners-announces-december-2026-monthly-cash-distributions-for-its-etfs-and-etf-series-securities.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/en/canoe-financial-announces-an-estimated-special-non-cash-distribution-for-canoe-eit-income-fund.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426499/0/fr/la-financi%C3%A8re-canoe-annonce-une-distribution-sp%C3%A9ciale-autre-qu-en-esp%C3%A8ces-estimative-pour-le-fonds-de-revenu-canoe-eit.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426491/0/en/ninepoint-partners-announces-estimated-december-2026-special-year-end-and-annual-notional-distributions-for-its-etfs-and-etf-series-securities.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/en/jpmorgan-announces-estimated-cash-distributions-for-the-jpmorgan-etfs.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426346/0/fr/jpmorgan-annonce-des-distributions-en-esp%C3%A8ces-estim%C3%A9es-pour-les-fnb-jpmorgan.html": "2026-12-24",
-    "https://www.globenewswire.com/news-release/2026/12/22/3426318/0/en/ft-portfolios-canada-co-announces-distribution-for-its-exchange-traded-funds.html": "2026-12-24",
     "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html": "2026-12-25",
     "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html": "2026-12-26",
     "https://www.prnewswire.com/news-releases/alliancebernstein-closed-end-funds-announce-distribution-rates-302975441.html": "2026-12-28",
@@ -76,10 +63,11 @@
     "https://www.prnewswire.com/news-releases/neuberger-next-generation-connectivity-fund-inc-302975400.html": "2026-12-31",
     "https://www.prnewswire.com/news-releases/neuberger-energy-infrastructure-and-income-fund-announces-monthly-distribution-302975425.html": "2026-12-31",
     "https://www.prnewswire.com/news-releases/john-hancock-financial-opportunities-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976534.html": "2026-12-31",
-    "https://www.prnewswire.com/news-releases/john-hancock-diversified-income-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976535.html": "2026-12-31"
+    "https://www.prnewswire.com/news-releases/john-hancock-diversified-income-fund-notice-to-shareholders--sources-of-distribution-under-section-19a-302976535.html": "2026-12-31",
+    "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html": "2027-01-01"
   },
   "tier1_last": {
-    "O": "2026-11-30",
+    "O": "2026-12-31",
     "KO": "2026-12-01",
     "PEP": "2026-12-04",
     "JNJ": "2026-11-24",
@@ -93,13 +81,13 @@
     "MAIN": "2026-12-18",
     "ARCC": "2026-12-15",
     "SCHD": "2026-12-09",
-    "JEPI": "2026-12-01",
-    "JEPQ": "2026-12-01",
+    "JEPI": "2026-12-31",
+    "JEPQ": "2026-12-31",
     "QQQI": "2026-11-18",
     "SPYI": "2026-11-18",
     "DIVO": "2026-12-30",
     "GPIQ": "2026-12-01",
-    "MSTY": "2026-12-24",
+    "MSTY": "2026-12-31",
     "ULTY": "2026-12-30"
   },
   "initialized": true
