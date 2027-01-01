@@ -7,5 +7,7 @@
   "text": "Just in:\n\n$O ex-dividend date: Dec 31 💰\n\n$0.275/share\nUp 0.4% from $0.274 last payout 📈\n$10,000 invested earns about $48 from this payout",
   "post_at": "2027-01-01T13:00:00+00:00",
   "created_at": "2027-01-01T07:57:27.569835+00:00",
-  "source": "yahoo"
+  "source": "yahoo",
+  "failed_at": "2027-01-01T19:29:45.597870+00:00",
+  "error": "Missed its time by more than 6:00:00, so it was not posted"
 }
