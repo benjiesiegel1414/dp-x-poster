@@ -1,9 +1,5 @@
 {
   "counts": {
-    "2026-12-25": {
-      "tier1": 0,
-      "tier2": 0
-    },
     "2026-12-26": {
       "tier1": 0,
       "tier2": 0
@@ -31,10 +27,13 @@
     "2027-01-01": {
       "tier1": 4,
       "tier2": 0
+    },
+    "2027-01-02": {
+      "tier1": 0,
+      "tier2": 0
     }
   },
   "seen": {
-    "https://www.globenewswire.com/news-release/2026/12/24/3427353/0/en/brookfield-real-assets-income-fund-inc-declares-q1-2027-distribution-schedule.html": "2026-12-25",
     "https://www.prnewswire.com/news-releases/zimmer-biomet-announces-quarterly-dividend-for-fourth-quarter-of-2026-302972055.html": "2026-12-26",
     "https://www.prnewswire.com/news-releases/alliancebernstein-closed-end-funds-announce-distribution-rates-302975441.html": "2026-12-28",
     "https://www.prnewswire.com/news-releases/infrastructure-capital-announces-dividend-increases-for-the-infrastructure-capital---bond-income-etf-bnds-equity-income-etf-icap-small-cap-income-etf-scap-and-nasdaq-option-income-etf-qvol-302975975.html": "2026-12-29",
